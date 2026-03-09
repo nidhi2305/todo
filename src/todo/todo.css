@@ -1,0 +1,348 @@
+ *{
+    margin: 0;
+    padding: 0;
+    
+}
+body{
+    font-family: calibri;
+    background-color: #f8f9fa;
+    padding: 20px;
+}
+
+
+.style1{
+    /* color:white;
+    background-color: navy;
+    text-align: center; */
+
+    color: white;
+    background-color: rgb(38, 38, 143);
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#add{
+    /* display:block;
+    margin: 20px auto;
+    text-align: center;
+    height:40px;
+    width:350px;
+    border-radius:5px; */
+
+    display: block;
+    margin: 20px auto;
+    height: 45px;
+    width: 360px;
+    border-radius: 8px;
+    background-color: rgb(38, 38, 148);
+    color: white;
+    border: none;
+    font-size: 18px;
+    padding: 3px 3px 3px 3px;
+    text-align: center;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+   
+}
+
+#add:hover{
+    opacity: 0.6;
+}
+#textarea{
+    display:block;
+    resize: none;
+    margin: 10px auto;
+    margin-top:10px;
+    margin-bottom:10px;
+    height:200px;
+    width:350px;
+    padding: 5px;
+}
+textarea:focus{
+    outline-color:blue;
+}
+   
+#container{
+    
+    max-height:300px;
+    width:700px;
+    margin: 0 auto;
+    padding:20px;
+    padding-left: 5px;
+    overflow: auto;
+    scrollbar-width: none;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.6);
+    
+}
+
+li{
+    /* color:blue;
+    font-size: medium;
+    font-weight: 15px;
+    list-style-type: none;
+    margin-bottom:15px;
+    padding-left: 0px;
+    padding:4px;
+    border-left: 4px solid red;
+    border-radius: 4px; */
+
+    color: #495057;
+    font-size: 16px;
+    font-weight: 500;
+    list-style-type: none;
+    margin-bottom: 15px;
+    padding: 12px 15px;
+    background-color: white;
+    border-left: 4px solid #4e54c8;
+    
+    border-radius: 8px;
+    /* display: flex;
+    justify-content: space-between;
+    align-items: center; */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    
+}
+
+li:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.button{
+    float:right;
+    text-align: center;
+    color:white;
+    height:30px;
+    padding:0 15px;
+    margin-left:15px;
+    border-top-right-radius: 9px;
+    border-bottom-left-radius: 9px;
+    border-color: transparent;
+}
+
+.button:hover {
+    opacity: 0.5; 
+}
+
+.custom-modal{
+   
+    position: absolute;
+    top: 20px; 
+    left: 50%;
+   
+}
+
+#editTaskarea{
+    
+    display:block;
+    resize: none;
+    margin: 10px auto;
+    margin-top:10px;
+    margin-bottom:10px;
+    height:150px;
+    width:350px;
+}
+
+.close-btn {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.modal-footer {
+    margin-top: 10px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 0px;
+} 
+
+
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    padding: 20px;
+}
+
+.style1 {
+    color: white;
+    background: linear-gradient(135deg, #3a7bd5, #00d2ff);
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#add {
+    display: block;
+    margin: 20px auto;
+    height: 45px;
+    width: 360px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #4e54c8, #8f94fb);
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#add:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+#textarea {
+    display: block;
+    resize: none;
+    margin: 20px auto;
+    height: 200px;
+    width: 360px;
+    padding: 15px;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+#textarea:focus {
+    outline: none;
+    border-color: #3a7bd5;
+}
+
+#container {
+    max-height: 400px;
+    width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+    overflow: auto;
+    scrollbar-width: none;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+li {
+    color: #495057;
+    font-size: 16px;
+    font-weight: 500;
+    list-style-type: none;
+    margin-bottom: 15px;
+    padding: 12px 15px;
+    background-color: white;
+    border-left: 4px solid #4e54c8;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+li:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+}
+
+.button {
+    text-align: center;
+    color: white;
+    height: 35px;
+    width: 35px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.button:hover {
+    transform: scale(1.1);
+}
+
+.button.delete {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+.button.edit {
+    background: linear-gradient(135deg, #4776E6, #8E54E9);
+}
+
+.custom-modal .modal-content {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+    border-bottom: none;
+    padding: 20px;
+}
+
+.modal-title {
+    color: #495057;
+    font-weight: 600;
+}
+
+.modal-body {
+    padding: 0 20px;
+}
+
+.modal-footer {
+    border-top: none;
+    padding: 20px;
+    justify-content: space-between;
+}
+
+#editTaskarea {
+    display: block;
+    resize: none;
+    margin: 20px auto;
+    height: 150px;
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#editTaskarea:focus {
+    outline: none;
+    border-color: #3a7bd5;
+}
+
+.modal-footer .button {
+    width: 100px;
+    height: 40px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.modal-footer .button.cancel {
+    background: linear-gradient(135deg, #6c757d, #495057);
+}
+
+.modal-footer .button.save {
+    background: linear-gradient(135deg, #4e54c8, #8f94fb);
+} */
